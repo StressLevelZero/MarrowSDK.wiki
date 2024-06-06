@@ -35,4 +35,4 @@ If the mod included a `Spawnable` custom item, you can find the item in the Util
 
 # Preparing a Packed Pallet for Distribution
 
-Review the [Sharing Packed Content](./SharingPackedContent.md) guide to ensure your Marrow content is ready.
+Review the [Sharing Packed Content](./SharingPackedContent) guide to ensure your Marrow content is ready.

@@ -8,7 +8,7 @@
 
 #### Zone Items, like Zone Events, listen for Zone events and trigger an action when activated, like enabling a realtime light to indicate an " alert" status, disabling a "forcefield" barrier or calling the SpawnSpawnable() method on a manual Crate Spawner.
 
-## [Zones with Zone Links](ZoneLinks.md)
+## [Zones with Zone Links](ZoneLinks)
 Zones with Zone Links track the player and any entities within their bounds as they move throughout the level and convey events to their linked neighbors using Primary and Secondary event types.  
 
 - A **Primary** Zone link event occurs when a valid activator, like the player, enters or exits the current Zone. When this happens, any Zones that are linked to the Primary Zone experience a **Secondary** activation event.  
@@ -17,12 +17,12 @@ Zones with Zone Links track the player and any entities within their bounds as t
 
 <img src="./Images/Zones/zone_with_link.png" width="800">
 
-## [Zones with Zone Events](ZoneEvents.md)
+## [Zones with Zone Events](ZoneEvents)
 Used to trigger events and actions
 
 <img src="./Images/Zones/activate_null_spawner_zoneevent.png" width="400">
 
-## [Zones with Zone Load Level](ZoneLoadLevel.md)
+## [Zones with Zone Load Level](ZoneLoadLevel)
 Used to trigger a level change
 
 <img src="./Images/Zones/zoneloadlevel_to_hub.png" width="400">
@@ -37,8 +37,8 @@ Zone Links, Zone Events and Zone Load Level use Activator Tags to define a set o
  - Normally, Crate Spawners auto-fire when the Linked Zone they reside in gets activated.  To override this, a <b>Zone Event</b> with the Player BoneTag Activator can be used to activate a Crate Spawner manually.  First, set the Crate Spawner to Manual Mode.  Then, add the Crate Spawner to the Zone Event's <i>On Zone Enter</i> section and give it the action of <i>SpawnSpawnable()</i>.  Now, the Crate Spawner will only be activated when the Player triggers the <b>Zone Event</b>, not when entering the Linked Zone associated with the Crate Spawner.
  - A Zone Load Level with the Activator of Player sends them back to the BONELAB Hub at the end of an intense boss battle.
 
-## [Creating Zones with Zone Links](ZoneLinks.md)
+## [Creating Zones with Zone Links](ZoneLinks)
 
-## [Creating Zones with Zone Events](ZoneEvents.md)
+## [Creating Zones with Zone Events](ZoneEvents)
 
-## [Creating Zones with Zone Load Level](ZoneLoadLevel.md) 
+## [Creating Zones with Zone Load Level](ZoneLoadLevel) 

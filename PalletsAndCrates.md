@@ -30,7 +30,7 @@ Each Crate holds a single object that represents the physical content of the gam
 # <img align="left" width="32" height="32" src="./Images/datacard.png" style="padding-right: 10px"/> Data Cards
 
 Data Cards represent digital content in the game:
-- **Bone Tags**: References to the Player and other objects.  Used by [Zones](./Zones.md) and the Activator Tags permissions system.
+- **Bone Tags**: References to the Player and other objects.  Used by [Zones](./Zones) and the Activator Tags permissions system.
 - **Mono Disc**: Music and ambience tracks
 
 
@@ -55,14 +55,14 @@ If you already have a .unity scene file that you want to the Level Crate to use,
 
 ## <img align="left" width="32" height="32" src="./Images/crate.png" style="padding-right: 10px"/> Types of Crates
 
-### - <img align="left" width="32" height="32" src="./Images/crate-ball.png" style="padding-right: 10px"/> [Spawnable Crate](Spawnables.md)
+### - <img align="left" width="32" height="32" src="./Images/crate-ball.png" style="padding-right: 10px"/> [Spawnable Crate](Spawnables)
 
-### - <img align="left" width="32" height="32" src="./Images/crate-avatar.png" style="padding-right: 10px" /> [Avatar Crate](Avatars.md) 
+### - <img align="left" width="32" height="32" src="./Images/crate-avatar.png" style="padding-right: 10px" /> [Avatar Crate](Avatars) 
 
-### - <img align="left" width="32" height="32" src="./Images/crate-level.png" style="padding-right: 10px" /> [Level Crate](Levels.md) 
+### - <img align="left" width="32" height="32" src="./Images/crate-level.png" style="padding-right: 10px" /> [Level Crate](Levels) 
 
 ## <img align="left" width="32" height="32" src="./Images/datacard.png" style="padding-right: 10px"/> Types of Data Cards
 
-### - <img align="left" width="32" height="32" src="./Images/bonetag.png" style="padding-right: 10px"/> [BoneTags](BoneTags.md)
+### - <img align="left" width="32" height="32" src="./Images/bonetag.png" style="padding-right: 10px"/> [BoneTags](BoneTags)
 
-### - <img align="left" width="32" height="32" src="./Images/monodisc.png" style="padding-right: 10px" /> [Mono Discs](MonoDiscs.md) 
+### - <img align="left" width="32" height="32" src="./Images/monodisc.png" style="padding-right: 10px" /> [Mono Discs](MonoDiscs) 

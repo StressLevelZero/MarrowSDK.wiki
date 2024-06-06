@@ -16,7 +16,7 @@ https://mod.io/g/bonelab/r/best-practices-for-level-creation
 
 ### Levels Overview
 
-Bonelab levels are a Unity Scene or collection of Scenes (see [Scene Chunks](SceneChunks.md)) that contain the geometry, textures, lighting, reflection probes, light probes, triggers, [Zones](Zones.md), [Zone Events](ZoneEvents.md), a myriad of [CrateSpawners](Spawnables.md), that range from items and weapons the player can use to enemy NPCs to fight.  In addition to lighting, a level's mood is often set through its music and ambient sounds.  Zone Link Items, like [Zone Music](ZoneMusic.md) and [Zone Ambience](ZoneAmbience.md), coupled with Reverb data and Reverb Zones, provide the means to texture a level with a rich audio landscape.  Each level must contain one [Player Marker](PlayerMarker.md), which acts as its spawn point.
+Bonelab levels are a Unity Scene or collection of Scenes (see [Scene Chunks](SceneChunks)) that contain the geometry, textures, lighting, reflection probes, light probes, triggers, [Zones](Zones), [Zone Events](ZoneEvents), a myriad of [CrateSpawners](Spawnables), that range from items and weapons the player can use to enemy NPCs to fight.  In addition to lighting, a level's mood is often set through its music and ambient sounds.  Zone Link Items, like [Zone Music](ZoneMusic) and [Zone Ambience](ZoneAmbience), coupled with Reverb data and Reverb Zones, provide the means to texture a level with a rich audio landscape.  Each level must contain one [Player Marker](PlayerMarker), which acts as its spawn point.
 
 ## Create a Level Crate
 
@@ -37,4 +37,4 @@ If you already have a .unity scene file that you want to the Level Crate to use,
 
 <img src="./Images/default_level.png" width="800px">
 
-Most Arena-style levels or small levels will work fine as single scene levels.  However, building a custom campaign level with large amounts of environmental detail that may span enormous areas should leverage the [Scene Chunks](SceneChunks.md) system that dynamically streams in and out additive scenes based on the player's location.  This allows for much greater fidelity and has significant performance benefits.
+Most Arena-style levels or small levels will work fine as single scene levels.  However, building a custom campaign level with large amounts of environmental detail that may span enormous areas should leverage the [Scene Chunks](SceneChunks) system that dynamically streams in and out additive scenes based on the player's location.  This allows for much greater fidelity and has significant performance benefits.

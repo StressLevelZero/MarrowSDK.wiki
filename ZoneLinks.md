@@ -82,5 +82,5 @@ Zone Links use Activator Tags to define a set of permissions for activating the 
 Zone Music and Zone Ambience use the Zone Links system to add auditory texture to your level.  The Zone Link component has buttons to quickly create new Zone Music or Zone Ambience objects.
 
 ### Learn more about
-- ### [Zone Music](ZoneMusic.md)
-- ### [Zone Ambience](ZoneAmbience.md)
+- ### [Zone Music](ZoneMusic)
+- ### [Zone Ambience](ZoneAmbience)

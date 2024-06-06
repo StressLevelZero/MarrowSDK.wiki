@@ -5,7 +5,7 @@ Spawnable Crates are physical objects that have at least one rigidbody and can b
 
 If the Marrow SDK has correctly detected your BONELAB install location, then the Asset Warehouse will automatically be populated with the External Pallet: `BONELAB Content`, allowing for any vanilla BONELAB content to be included in your project.
 
-- See the [Getting Started](Home.md#getting-started) section for details if you have any game install discovery issues.
+- See the [Getting Started](Home#getting-started) section for details if you have any game install discovery issues.
 
 ![Image](Images/bonelab_content_pallet.png)
 
@@ -43,4 +43,4 @@ Use the `Stress Level Zero -> Void Tools -> AW Spawner Window` menu to show the 
 2. Open the selection picker using the circle button to the right of the `Spawnable Crate Reference` field and select the desired Spawnable.
 3. Adjust the CrateSpawner in the hierarchy so it is a child of the linked Zone in which it resides.
 
-#### Optional: If the Crate Spawner should not automatically trigger when an activator (usually the player) triggers its Zone Link, set the Crate Spawner to `Manual Mode` and set up a [Zone Event](ZoneEvents.md).  
+#### Optional: If the Crate Spawner should not automatically trigger when an activator (usually the player) triggers its Zone Link, set the Crate Spawner to `Manual Mode` and set up a [Zone Event](ZoneEvents).  
