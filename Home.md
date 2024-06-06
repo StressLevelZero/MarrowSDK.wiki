@@ -4,7 +4,7 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
 ## Creating Marrow Content
 - [Project Setup](ProjectSetup)
 - [Getting Started](#getting-started)
-- [Creating a Pallet / Crates / Datacards](PalletsAndCrates.md)
+- [Creating a Pallet / Crates / Datacards](PalletsAndCrates)
   - [Spawnable Crate](Spawnables) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into levels
   - [Avatar Crate](Avatars) - Create and play as a custom avatar
   - [Level Crate](Levels) - Design a custom Bonelab level
@@ -26,7 +26,7 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
 
 Project Setup
 ---
-Watch the step-by-step <b>MarrowSDK [Project Setup Guide](https://www.youtube.com/watch?v=U5jynJcDjvo)</b>, the <b>[Getting Started Guide](https://www.youtube.com/watch?v=M4B0TOG-b94)</b> on YouTube or follow the written <b>[Project Setup](ProjectSetup.md)</b> guide.
+Watch the step-by-step <b>MarrowSDK [Project Setup Guide](https://www.youtube.com/watch?v=U5jynJcDjvo)</b>, the <b>[Getting Started Guide](https://www.youtube.com/watch?v=M4B0TOG-b94)</b> on YouTube or follow the written <b>[Project Setup](ProjectSetup)</b> guide.
 
 
 Getting Started
