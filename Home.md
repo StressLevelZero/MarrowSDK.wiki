@@ -2,7 +2,7 @@
 Welcome to the MarrowSDK Wiki.  This is a public resource containing usage documentation for the MarrowSDK.
 
 ## Creating Marrow Content
-- [Project Setup](ProjectSetup.md)
+- [Project Setup](ProjectSetup)
 - [Getting Started](#getting-started)
 - [Creating a Pallet / Crates / Datacards](PalletsAndCrates.md)
   - [Spawnable Crate](Spawnables.md) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into levels
