@@ -5,23 +5,23 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
 - [Project Setup](ProjectSetup)
 - [Getting Started](#getting-started)
 - [Creating a Pallet / Crates / Datacards](PalletsAndCrates.md)
-  - [Spawnable Crate](Spawnables.md) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into levels
-  - [Avatar Crate](Avatars.md) - Create and play as a custom avatar
-  - [Level Crate](Levels.md) - Design a custom Bonelab level
-  - [Bone Tag Data Card](BoneTags.md) - Digital data used to reference the Player and other items, used to organize crates, etc.
-  - [Mono Disc Data Card](MonoDiscs.md) - Reference digital audio data
-- [Zones](Zones.md)
-  - [Zone Links](ZoneLinks.md)
-  - [Zone Events](ZoneEvents.md)
-  - [Zone Load Level](ZoneLoadLevel.md)
-- [ZoneLinkItems](ZoneLinkItems.md)
-  - [Zone Music](ZoneMusic.md)
-  - [Zone Ambience](ZoneAmbience.md)
-- [Pallet Packing / Mod Installation](BuildPallet.md)
-- [Mod Repositories](ModRepositories.md)
-- [Developer Mode](DeveloperMode.md)
-- [UltEvents](UltEvents.md)
-- [Sharing Packed Content](SharingPackedContent.md)
+  - [Spawnable Crate](Spawnables) - Spawn vanilla Bonelab items with the Bonelab Spawnable Pallet, spawn custom items into levels
+  - [Avatar Crate](Avatars) - Create and play as a custom avatar
+  - [Level Crate](Levels) - Design a custom Bonelab level
+  - [Bone Tag Data Card](BoneTags) - Digital data used to reference the Player and other items, used to organize crates, etc.
+  - [Mono Disc Data Card](MonoDiscs) - Reference digital audio data
+- [Zones](Zones)
+  - [Zone Links](ZoneLinks)
+  - [Zone Events](ZoneEvents)
+  - [Zone Load Level](ZoneLoadLevel)
+- [ZoneLinkItems](ZoneLinkItems)
+  - [Zone Music](ZoneMusic)
+  - [Zone Ambience](ZoneAmbience)
+- [Pallet Packing / Mod Installation](BuildPallet)
+- [Mod Repositories](ModRepositories)
+- [Developer Mode](DeveloperMode)
+- [UltEvents](UltEvents)
+- [Sharing Packed Content](SharingPackedContent)
 
 
 Project Setup
