@@ -17,7 +17,7 @@ Developer Mode is a flag to enable functionality used by the MarrowSDK to interf
 
 ## DevMode Commands
 
-The following commands are available to autoamte and streamline various modding processes (level reloading, pallet reloading, adding and removing mod repos, etc.) without having to restart Bonelab:
+The following commands are available to automate and streamline various modding processes (level reloading, pallet reloading, adding and removing mod repos, etc.) without having to restart Bonelab:
 
 ```
 assetwarehouse.reload: Reload Pallet
