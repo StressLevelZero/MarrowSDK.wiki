@@ -4,6 +4,7 @@ Requirements
 ---
 * Unity Version `2021.3.16f1`
   * Only SLZ-URP compatible shaders will render properly
+  * Using the Universal 3D SRP (Universal Render Pipeline) will cause errors
 * Basic Unity Knowledge
 
 Project Setup
