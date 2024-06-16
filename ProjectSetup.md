@@ -23,7 +23,7 @@ Watch the step-by-step <b>MarrowSDK [Project Setup Guide](https://www.youtube.co
 - Once Unity is installed, create a <b>New Project</b>.  If you have other Unity Editor versions, be sure to select `2021.3.16f1` from the list at the top of the window. 
 
 ![3dcore](./Images/UnityProjectModules/hub3dcore_install.png)
-- Create a new `3D Core` project for your mod. (Note this change from older MarrowSDK versions... do <i><b>not</b></i> choose 3D (URP))  
+- Create a new `3D (Built-in Render Pipeline) Core` project for your mod. (Note this change from older MarrowSDK versions... do <i><b>not</b></i> choose Universal 3D SRP (Universal Render Pipeline))  
 
 ## Add the SLZ Scoped Registry
 
