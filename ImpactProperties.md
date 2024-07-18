@@ -21,7 +21,7 @@ When the Surface Painter overlay is active, only non-trigger colliders and a spe
 
 An Impact Properties component that is missing its Surface Data Card will appear as a cyan checkerboard pattern.
 
-Otherwise, surfaces will be color-coded according to the legend in the Surface Painter overlay.  To update the Surface Data Card, select the object(s) in the scene or hierarchy, click a Surface Data Card from the list in the overlay, and then click Paint Selection.  This wlil update the selection with the chosen Surface Data Card, essentially allowing you to "paint" surface data information into your level.  If a surface is missing its Impact Properties component, "painting" it will add the component and then apply the desired Surface data.  
+Otherwise, surfaces will be color-coded according to the legend in the Surface Painter overlay.  To update the Surface Data Card, select the object(s) in the scene or hierarchy, click a Surface Data Card from the list in the overlay, and then click Paint Selection.  This will update the selection with the chosen Surface Data Card, essentially allowing you to "paint" surface data information into your level.  If a surface is missing its Impact Properties component, "painting" it will add the component and then apply the desired Surface data.  
 
 If the Apply PhysMaterials toggle is enabled (default), then painting also applies the suggested physical material for a surface.
 
