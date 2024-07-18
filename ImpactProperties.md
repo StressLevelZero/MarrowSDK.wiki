@@ -11,7 +11,7 @@ Each Surface Data Card includes a suggested Physical Material that matches the S
 
 <img src="./Images/ImpactProps/sdp_scene.png" />
 
-There are several tools that help populate a level with Impact Properties and Physics Materials.  If you prefer visual and spacial tools, the **Surface Painter** will enable an overlay that shows the surface data cards applied on any Impact Properties component in the scene.  This overlay can be enabled from the Unity Overlays menu (press spacebar with the Scene view in focus) or by clicking the *Gizmo Options* button at the bottom of any Impact Properties component.
+There are several tools that help populate a level with Impact Properties and Physics Materials.  If you prefer visual and spatial tools, the **Surface Painter** will enable an overlay that shows the surface data cards applied on any Impact Properties component in the scene.  This overlay can be enabled from the Unity Overlays menu (press spacebar with the Scene view in focus) or by clicking the *Gizmo Options* button at the bottom of any Impact Properties component.
 
 ## Surface Painter Overlay
 
