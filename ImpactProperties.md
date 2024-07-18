@@ -3,7 +3,7 @@
 
 #### Impact Properties use [Surface Data Cards](SurfaceDataCards) to add physical properties to colliders in the environment that control the visual effects and decals that occur when the surface is hit.  Impact Property components are typically found on static colliders objects or dynamic rigidbody objects.
 
-Each Surface Data Card includes a suggested Physical Material that matches the Surface Data.  If the object's current Phsycal Material does not match the suggestion from the Surface Data Card, an option will appear showing the suggestion and a button to apply the suggested physical material.  However, Surface Data Cards do *not* need to match their physical material... BONELAB, for example, uses the carpet physical material for static Blood surfaces.
+Each Surface Data Card includes a suggested Physical Material that matches the Surface Data.  If the object's current Physical Material does not match the suggestion from the Surface Data Card, an option will appear showing the suggestion and a button to apply the suggested physical material.  However, Surface Data Cards do *not* need to match their physical material... BONELAB, for example, uses the carpet physical material for static Blood surfaces.
 
 <img src="./Images/ImpactProps/impactprops_inspector.png" /> <img src="./Images/ImpactProps/impactprops_inspector_suggest.png" />
 
