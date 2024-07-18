@@ -10,6 +10,8 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
   - [Level Crate](Levels) - Design a custom Bonelab level
   - [Bone Tag Data Card](BoneTags) - Digital data used to reference the Player and other items, used to organize crates, etc.
   - [Mono Disc Data Card](MonoDiscs) - Reference digital audio data
+  - [Surface Data Card](SurfaceDataCards) - References digital surface data, controls the visual effects of surface impacts and includes physical material defaults
+
 - [Zones](Zones)
   - [Zone Links](ZoneLinks)
   - [Zone Events](ZoneEvents)
@@ -17,6 +19,9 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
 - [ZoneLinkItems](ZoneLinkItems)
   - [Zone Music](ZoneMusic)
   - [Zone Ambience](ZoneAmbience)
+- [Impact Properties](ImpactProperties)
+  - [Surface Painter Overlay](ImpactProperties#surface-painter-overlay)
+
 - [Pallet Packing / Mod Installation](BuildPallet)
 - [Mod Repositories](ModRepositories)
 - [Developer Mode](DeveloperMode)
