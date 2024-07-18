@@ -33,7 +33,7 @@ A small button in the upper right of the Surface Painter Overlay allows you to q
 
 <img src="./Images/ImpactProps/impactprops_utils.png" /> 
 
-The Impact Properties Utils window is an alternative way to apply Surface Data to your level.  It gathers all of the Imapct Properties throughout a level into an extensive list.  From there, you can perform singular or mass-update operations in order to apply Surface Data.  Clicking on an item in the list will select that object in the hierarchy.  Any changes made will be highlighted and then must be confirmed with the Apply Modified Fields button to apply all current modifications.  Each change can also be applied manually using each field's Apply button.  
+The Impact Properties Utils window is an alternative way to apply Surface Data to your level.  It gathers all of the Impact Properties throughout a level into an extensive list.  From there, you can perform singular or mass-update operations in order to apply Surface Data.  Clicking on an item in the list will select that object in the hierarchy.  Any changes made will be highlighted and then must be confirmed with the Apply Modified Fields button to apply all current modifications.  Each change can also be applied manually using each field's Apply button.  
 
 For mass-applications, you can select multiple objects in the list and then use the Apply to Entire Selection section of the tool.
 

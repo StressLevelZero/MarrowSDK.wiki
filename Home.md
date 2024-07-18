@@ -48,5 +48,5 @@ Getting Started
 - Use the Asset Warehouse button in the upper left of the Unity window to display the Asset Warehouse whenever you need it. 
 
 - Create a Working Pallet, select it in the Asset Warehouse and add a new Level Crate.
-- The Default Marrow Scene will create a basic template that includes the essential components of a level, so you can focus being creative!
+- The Default Marrow Scene will create a basic template that includes the essential components of a level, so you can focus on being creative!
 
