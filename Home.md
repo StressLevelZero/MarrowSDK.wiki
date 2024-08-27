@@ -21,6 +21,7 @@ Welcome to the MarrowSDK Wiki.  This is a public resource containing usage docum
   - [Zone Ambience](ZoneAmbience)
 - [Impact Properties](ImpactProperties)
   - [Surface Painter Overlay](ImpactProperties#surface-painter-overlay)
+- [Fixtures](Fixtures)
 
 - [Pallet Packing / Mod Installation](BuildPallet)
 - [Mod Repositories](ModRepositories)
