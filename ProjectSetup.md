@@ -64,4 +64,8 @@ Next, be sure `Packages: My Registries` is selected in the Project Manager Windo
 
 - Click Install.  This will install all three <b>Stress Level Zero</b> packages.  Please be patient as this process may take some time.
 
+- Finally, ensure the `Marrow Backlot` has been installed.  If not, select it and click Install.
+
+![backlotinstall](./Images/UnityProjectModules/install_backlot.png)
+
 - That's it!  No manual verification process is required.
